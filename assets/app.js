@@ -1,4 +1,6 @@
 import './stimulus_bootstrap.js';
+import 'flowbite';
+
 /*
  * Welcome to your app's main JavaScript file!
  *
